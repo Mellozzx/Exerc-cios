@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+
+<body>
+    <h1>Cadastro do Curso da aline</h1>
+
+    <form acton="">
+        <p>
+            <label for="inome_completo">Nome Completo</label>
+            <input type="text" id="inome_completo" name="nome" placeholder="Digite seu nome" required>
+        </p>
+        <p>
+            <label for="idade">Idade</label>
+            <input type="number" id="idade" name="idade" placeholder="Digite sua idade" required>
+        </p>
+        <p>
+            <label for="iemail">E-mail</label>
+            <input type="email" id="iemail" name="idade" placeholder="Digite seu email" required>
+        </p>
+        <p>
+            <label for="isenha">Senha</label>
+            <input type="passsword" id="isenha" name="senha" placeholder="Digite sua senha" required>
+        </p>
+
+        <p>
+            Turma:<br>
+            <input type="radio" id="imanhã" name="cor">
+            <label for="imanhã">Manhã</label>
+
+            <input type="radio" id="itarde" name="cor">
+            <label for="itarde">Tarde</label>
+
+            <input type="radio" id="inoite" name="cor">
+            <label for="inoite">Noite</label><br>
+        </p>
+        <p>Interesses:<br><!-- preencher os interesses com input de "checkbox" e label -->
+
+            <input type="checkbox" id="programação" name="programação">
+            <label for="iprogramação">Programação</label>
+
+            <input type="checkbox" id="Design" name="Design">
+            <label for="idesign">Tarde</label>
+
+            <input type="checkbox" id="games" name="games">
+            <label for="igames">Games</label>
+
+            <input type="checkbox" id="redes" name="redes">
+            <label for="iredes">Redes</label><br>
+        </p>
+        <p>
+            Cidade:
+            <select name="icidade" id="icidade">
+                <option value="icidade">Selecione...</option>
+                <option value="icidade">São Paulo</option>
+                <option value="icidade">Rio de Janeiro</option>
+                <option value="icidade">Belo Horizonte</option>
+            </select>
+        </p>
+        <p>
+            <label for="imensagem">Mensagem</label>
+            <textarea name="30" id="imensagem"></textarea><!-- Deixa uma area pra escrever algo como -->
+        </p>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpar">
+    </form>
+
+</body>
+
+</html>
